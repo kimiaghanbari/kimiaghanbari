@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Kimia 👋
 
-<!--
-**kimiaghanbari/kimiaghanbari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student
+🐍 Learning Python & Backend Development
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Currently Learning
+
+I'm currently focusing on backend development with Python and building practical projects to improve my programming skills.
+
+---
+
+### 🚀 Projects
+
+**[To-Do List API](https://github.com/kimiaghanbari/todo-project)**
+A RESTful To-Do List backend built with **FastAPI**, **MySQL**, **SQLAlchemy**, and **JWT Authentication**.
+
+---
+
+### 🎯 Goals
+
+* Become a skilled Backend Developer
+* Build real-world projects
+* Improve my Python and software engineering skills
+* Contribute to open-source projects
+
+---
+
+### 📫 Connect with me
+
+GitHub: [@kimiaghanbari](https://github.com/kimiaghanbari)
